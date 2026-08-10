@@ -84,7 +84,7 @@ a {
 .hero-strip span {
   padding: 10px 14px;
   border-radius: 999px;
-  background: white;
+  background: red;
   border: 1px solid rgba(255, 255, 255, 0.08);
   text-transform: lowercase;
   font-weight: 700;
