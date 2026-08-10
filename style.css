@@ -70,7 +70,7 @@ a {
   margin: 0;
   font-size: clamp(1rem, 2vw, 1.3rem);
   line-height: 1.7;
-  color: white;
+  color: aqua;
 }
 
 .hero-strip {
@@ -89,7 +89,7 @@ a {
   text-transform: lowercase;
   font-weight: 700;
   letter-spacing: 0.02em;
-  color: rgba(244, 247, 251, 0.92);
+  color: white;
 }
 
 @media (max-width: 640px) {
